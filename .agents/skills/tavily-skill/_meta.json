@@ -1,0 +1,13 @@
+{
+  "owner": "fangkelvin",
+  "slug": "tavily-skill",
+  "displayName": "Tavily Skill",
+  "latest": {
+    "version": "1.0.0",
+    "publishedAt": 1778994280038,
+    "commit": null
+  },
+  "history": [],
+  "updatedAt": "2026-05-17T05:04:40.038Z",
+  "createdAt": "2026-03-01T16:35:48.286Z"
+}
